@@ -44,15 +44,7 @@ set(FLECS_STATIC ON CACHE BOOL "Build Flecs as a static library" FORCE)
 FetchContent_MakeAvailable(flecs)
 
 add_executable(engine
-    src/main.cpp
-    src/core/app.cpp
-    src/core/layer_stack.cpp
-    src/window/sdl3/sdl3_window.cpp
-    src/input/sdl3/sdl3_input_system.cpp
-    src/gpu/gfx_command_list.cpp
-    src/gpu/gfx_device.cpp
-    src/layers/editor_layer.cpp
-    src/layers/game_layer.cpp)
+    src/main.cpp)
 
 target_include_directories(engine PRIVATE include)
 target_link_libraries(engine PRIVATE SDL3::SDL3-static imgui flecs::flecs_static)
