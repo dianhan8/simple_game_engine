@@ -1,0 +1,20 @@
+# Build output
+build/
+
+# Compiled shaders
+assets/shaders/*.spv
+
+# ImGui layout state
+imgui.ini
+
+# Clangd cache
+.cache/
+
+# VSCode (keep .vscode/ if you share launch/task configs, remove if not)
+# .vscode/
+
+# Compiled binaries
+*.o
+*.a
+*.so
+*.out
